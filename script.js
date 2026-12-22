@@ -13,4 +13,4 @@ if (menuButton && nav) {
   }));
 }
 document.getElementById("year").textContent = new Date().getFullYear();
-document.getElementById("today-date").textContent = new Intl.DateTimeFormat("en-US", {month:"long", day:"numeric", year:"numeric"}).format(new Date()).toUpperCase() + " · GLOBAL ENERGY";
+document.getElementById("today-date").textContent = "FEBRUARY 20, 2019 · GLOBAL ENERGY";
